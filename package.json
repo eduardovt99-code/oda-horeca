@@ -6,8 +6,7 @@
   "scripts": {
     "dev": "vite --host",
     "build": "vite build",
-    "preview": "vite preview",
-    "start:backend": "node telegram-gateway.js"
+    "preview": "vite preview"
   },
   "dependencies": {
     "cors": "^2.8.6",

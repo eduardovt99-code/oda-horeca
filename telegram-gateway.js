@@ -11,9 +11,9 @@ import { processRawOrder } from './src/services/aiEngine.js';
 
 // --- CONFIGURATION ---
 // Paste your Telegram Bot Token here (Get it from @BotFather on Telegram in 30s)
-const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN || "8723134707:AAG15uFEfZfMZNh2MsaRmY3mTr6TqvGveoE";
+const TELEGRAM_BOT_TOKEN = "8723134707:AAG15uFEfZfMZNh2MsaRmY3mTr6TqvGveoE";
 // PRESENTATION MOCK MODE: Set to true to force immediate, successful detection of Coca-Cola 1L bottle for any photo upload!
-const MOCK_PRESENTATION_MODE = true; 
+const MOCK_PRESENTATION_MODE = false; 
 // ---------------------
 
 const app = express();
@@ -152,7 +152,7 @@ function broadcastToReact(data) {
   });
 }
 
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "AIzaSyAQFMkYNrcHwrwEJnjXFIB5GU8xTw0RUkQ";
+const GEMINI_API_KEY = "AIzaSyAQFMkYNrcHwrwEJnjXFIB5GU8xTw0RUkQ";
 
 // Helper to perform HTTPS GET requests returning JSON
 function httpsGetJson(url) {
@@ -1929,7 +1929,7 @@ function sendOrderConfirmationSummary(chatId, sender, items, requiresConfirmatio
 }
 
 // Start Server
-const PORT = process.env.PORT || 8080;
+const PORT = 8080;
 server.listen(PORT, () => {
   console.log("====================================================");
   console.log(`🚀 ODA Mobile Demo Gateway Server running on http://localhost:${PORT}`);

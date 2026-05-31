@@ -67,8 +67,7 @@ export default function App() {
   useEffect(() => {
     let ws;
     const connectWS = () => {
-      const wsUrl = import.meta.env.VITE_WS_URL || 'ws://localhost:8080';
-      ws = new WebSocket(wsUrl);
+      ws = new WebSocket('ws://localhost:8080');
       wsRef.current = ws;
 
       ws.onopen = () => {
